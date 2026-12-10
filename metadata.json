@@ -1,0 +1,6 @@
+{
+  "name": "SEOUL BEAUTY & CRM",
+  "description": "Интернет-магазин корейской косметики SEOUL BEAUTY и современная CRM-система для управления заказами, клиентами, товарами, складом и аналитикой.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
